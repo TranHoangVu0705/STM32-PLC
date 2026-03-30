@@ -1,0 +1,12 @@
+Record=TopLevelDocument|FileName=ROOT.SchDoc|SheetNumber=4
+Record=SheetSymbol|SourceDocument=ROOT.SchDoc|Designator=U_CAN|SchDesignator=U_CAN|FileName=CAN.SchDoc|SheetNumber=9|SymbolType=Normal|RawFileName=CAN.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=ROOT.SchDoc|Designator=U_DAC|SchDesignator=U_DAC|FileName=DAC.SchDoc|SheetNumber=11|SymbolType=Normal|RawFileName=DAC.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=ROOT.SchDoc|Designator=U_DIGITAL|SchDesignator=U_DIGITAL|FileName=DIGITAL.SchDoc|SheetNumber=6|SymbolType=Normal|RawFileName=DIGITAL.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=ROOT.SchDoc|Designator=U_DSDADC|SchDesignator=U_DSDADC|FileName=DSDADC.SchDoc|SheetNumber=7|SymbolType=Normal|RawFileName=DSDADC.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=ROOT.SchDoc|Designator=U_INPUT|SchDesignator=U_INPUT|FileName=INPUT.SchDoc|SheetNumber=5|SymbolType=Normal|RawFileName=INPUT.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=ROOT.SchDoc|Designator=U_LED|SchDesignator=U_LED|FileName=LED.SchDoc|SheetNumber=12|SymbolType=Normal|RawFileName=LED.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=ROOT.SchDoc|Designator=U_PULSE|SchDesignator=U_PULSE|FileName=PULSE.SchDoc|SheetNumber=8|SymbolType=Normal|RawFileName=PULSE.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=ROOT.SchDoc|Designator=U_SDADC|SchDesignator=U_SDADC|FileName=SDADC.SchDoc|SheetNumber=10|SymbolType=Normal|RawFileName=SDADC.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=NoMainPathDocument|SourceDocument=ROOT.SchDoc|FileName=M?c l?c.SchDoc|SheetNumber=2
+Record=NoMainPathDocument|SourceDocument=ROOT.SchDoc|FileName=Sõ ð? kh?i.SchDoc|SheetNumber=3
+Record=NoMainPathDocument|SourceDocument=ROOT.SchDoc|FileName=Trang b?a.SchDoc|SheetNumber=1
